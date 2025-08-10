@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number System Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Number System Converter</h1>
+        <p>Convert a number between different number systems like Binary, Decimal, Octal, and Hexadecimal.</p>
+
+        <div class="input-group">
+            <label for="inputNumber">Enter Number:</label>
+            <input type="text" id="inputNumber" placeholder="Enter number...">
+        </div>
+
+        <div class="select-group">
+            <label for="inputSystem">Choose Input System:</label>
+            <select id="inputSystem">
+                <option value="binary">Binary</option>
+                <option value="decimal">Decimal</option>
+                <option value="octal">Octal</option>
+                <option value="hexadecimal">Hexadecimal</option>
+            </select>
+        </div>
+
+        <div class="select-group">
+            <label for="outputSystem">Choose Output System:</label>
+            <select id="outputSystem">
+                <option value="binary">Binary</option>
+                <option value="decimal">Decimal</option>
+                <option value="octal">Octal</option>
+                <option value="hexadecimal">Hexadecimal</option>
+            </select>
+        </div>
+
+        <button onclick="convertNumber()">Convert</button>
+
+        <div class="output-group">
+            <label>Converted Number:</label>
+            <input type="text" id="output" readonly>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
